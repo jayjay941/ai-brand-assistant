@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI Brand Assistant Starter</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="intro">
+        <p class="eyebrow">Early-stage prototype</p>
+        <h1>AI Brand Assistant</h1>
+        <p>
+          A starter interface for generating structured creative prompts for brand strategy,
+          visual identity, ecommerce campaigns, social media, and AI image or video concepts.
+        </p>
+      </section>
+
+      <section class="workspace" aria-label="Prompt builder workspace">
+        <form class="panel" id="brand-form">
+          <div class="field-group">
+            <label for="brand">Brand or product</label>
+            <input id="brand" name="brand" type="text" placeholder="Example: Sustainable skincare brand">
+          </div>
+
+          <div class="field-group">
+            <label for="audience">Target audience</label>
+            <input id="audience" name="audience" type="text" placeholder="Example: Busy professionals aged 25-40">
+          </div>
+
+          <div class="field-group">
+            <label for="tone">Desired tone</label>
+            <input id="tone" name="tone" type="text" placeholder="Example: Calm, premium, warm, trustworthy">
+          </div>
+
+          <div class="field-group">
+            <label for="goal">Creative goal</label>
+            <textarea id="goal" name="goal" rows="4" placeholder="Example: Explore a visual direction for a product launch campaign."></textarea>
+          </div>
+
+          <div class="field-group">
+            <label for="task">Creative task</label>
+            <select id="task" name="task">
+              <option value="strategy">Brand strategy direction</option>
+              <option value="palette">Color palette concept</option>
+              <option value="typography">Typography pairing</option>
+              <option value="logo">Logo direction</option>
+              <option value="banner">Ecommerce banner concept</option>
+              <option value="social">Social media ideas</option>
+              <option value="image">AI image prompt</option>
+              <option value="video">AI video prompt</option>
+            </select>
+          </div>
+
+          <button type="submit">Generate starter prompt</button>
+        </form>
+
+        <section class="panel output-panel" aria-live="polite">
+          <div class="output-header">
+            <h2>Prompt Draft</h2>
+            <button class="secondary-button" id="copy-button" type="button">Copy</button>
+          </div>
+          <pre id="prompt-output">Fill in the brand details and generate a starter prompt.</pre>
+        </section>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
